@@ -1,6 +1,6 @@
 # Kihan Lee
 
-ML engineer working on LLM inference and serving: low-precision quantization (NVFP4), speculative decoding, and GPU serving on Kubernetes. Before that, 3 years in data science and data engineering.
+AI research engineer working on LLM inference and serving: low-precision quantization (NVFP4), speculative decoding, and GPU serving on Kubernetes. Before that, 3 years in data science and data engineering.
 
 ### Open source
 - **SGLang** [#35032](https://github.com/sgl-project/sglang/pull/35032): fix Llama 4 NVFP4 checkpoint loading (fused expert scales, packed q/k permute)
