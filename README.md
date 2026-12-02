@@ -6,7 +6,7 @@ AI research engineer working on LLM inference and serving: low-precision quantiz
 - [**kiln**](https://github.com/kihan-lee/kiln): quality gate for agent-written code that only blocks new violations. Runs the same checks from a Claude Code hook, pre-commit, and CI. Rust.
 - [**looped-fsdp2**](https://github.com/kihan-lee/looped-fsdp2): distributed pretraining of a looped transformer encoder with DeviceMesh, FSDP2, and distributed checkpointing. Tests check that sharded gradients match single-process training and that a resumed run is bit-identical to an uninterrupted one.
 - [**agentic-rag-orchestrator**](https://github.com/kihan-lee/agentic-rag-orchestrator): QLoRA-tuned Gemma-3-1B router that picks a RAG strategy per query. 98.7% routing accuracy, ~29% lower latency. M.Eng. thesis.
-- **DGX Spark serving stack** (private): single-node kubeadm cluster on GB10, Helm charts for vLLM. Gemma-4-26B-A4B NVFP4 with MTP speculative decoding at 76-80 tok/s.
+- [**dgx-spark-vllm-stack**](https://github.com/kihan-lee/dgx-spark-vllm-stack): vLLM serving stack for a single-node kubeadm cluster on DGX Spark (GB10). One Helm chart, per-model cards that record the measurement behind each flag, and benchmarks stored in git. Gemma-4-26B-A4B NVFP4 with MTP speculative decoding at 76-80 tok/s.
 
 ### Open source
 - **vLLM** [#50773](https://github.com/vllm-project/vllm/issues/50773#issuecomment-5308134465): showed the fusion passes match zero patterns on the NVFP4 path on sm_121 (v0.25, v0.26)
